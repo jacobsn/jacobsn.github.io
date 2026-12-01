@@ -5,9 +5,9 @@
     "staff": 1,
     "visiting": 1,
     "masters": 2,
-    "undergrad": 3,
+    "undergrad": 4,
     "highschool": 0,
-    "total": 22
+    "total": 23
   },
   "phd_graduates": 15
 }
