@@ -56,7 +56,7 @@ Consolidates mapping logic to avoid redundancy.
 
 {% endfor %}
 
-<div class="row g-0 bib-item {% if entry.code %}has-code{% endif %}" data-year="{{ entry.year }}">
+<div class="row g-0 bib-item {% if entry.code or entry.huggingface %}has-code{% endif %}" data-year="{{ entry.year }}">
   <div class="col-md-3 pe-md-4 mb-3 mb-md-0 position-relative">
     {% if is_spotlight %}
     <div class="position-absolute" style="z-index: 10; top: 0px; left: 0px;">
@@ -90,6 +90,12 @@ Consolidates mapping logic to avoid redundancy.
       <a href="{{ entry.code }}"
         class="badge bg-danger text-white p-2 text-decoration-none d-inline-flex align-items-center"
         style="background-color: #ba0c2f !important;"><i class="bi bi-github me-1"></i> code</a>
+      {% endif %}
+
+      {% if entry.huggingface %}
+      <a href="{{ entry.huggingface }}"
+        class="badge bg-light text-dark border p-2 text-decoration-none d-inline-flex align-items-center">
+        <img src="{{ site.baseurl }}/icons/huggingface.svg" alt="" width="14" height="14" class="me-1" aria-hidden="true"> hugging face</a>
       {% endif %}
 
       {% if entry.project %}
