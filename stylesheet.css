@@ -149,6 +149,18 @@ ol.bibliography li img {
   display: block;
 }
 
+ol.bibliography li img.hf-icon,
+.publications-sidebar img.hf-icon,
+.bib-links img.hf-icon {
+  width: 15px;
+  height: 15px;
+  max-height: 15px;
+  display: inline-block;
+  border: none;
+  border-radius: 0;
+  vertical-align: -0.15em;
+}
+
 .publications-sidebar .container {
   width: 100%;
   max-width: none;
