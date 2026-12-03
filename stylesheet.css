@@ -334,3 +334,77 @@ ol.bibliography li img.hf-icon,
     gap: 0.25rem;
   }
 }
+
+/* About / Speaker Kit page */
+.about-back-link {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.about-back-link:hover {
+  color: #ba0c2f;
+  text-decoration: none;
+}
+
+.bio-card {
+  padding: 1.25rem 1.4rem;
+  background: #fff;
+  border: 1px solid #e9e9e9;
+  border-top: 3px solid #ba0c2f;
+  border-radius: 6px;
+}
+
+.bio-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.bio-card-title {
+  font-size: 1.3rem;
+  margin: 0;
+  color: #222;
+}
+
+.bio-card-meta {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.bio-card-text {
+  color: #444;
+  line-height: 1.65;
+}
+
+.headshot-preview {
+  width: 100%;
+  max-width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.headshot-btn-primary {
+  background-color: #ba0c2f;
+  border-color: #ba0c2f;
+  color: #fff;
+}
+
+.headshot-btn-primary:hover {
+  background-color: #971b2f;
+  border-color: #971b2f;
+  color: #fff;
+}
+
+.headshot-btn {
+  color: #ba0c2f;
+  border-color: #ba0c2f;
+}
+
+.headshot-btn:hover {
+  background-color: #ba0c2f;
+  border-color: #ba0c2f;
+  color: #fff;
+}
